@@ -5,7 +5,7 @@ module.exports = {
 	config: {
 		name: "uid",
 		version: "1.3",
-		author: "NTKhang",
+		author: "Mohammad Rafu",
 		countDown: 5,
 		role: 0,
 		description: {
