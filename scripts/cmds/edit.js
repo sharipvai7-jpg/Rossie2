@@ -8,7 +8,7 @@ module.exports = {
     name: "edit",
     aliases: ["e"],
     version: "2.0.0",
-    author: "Arafat Sarder",
+    author: "Mohammad Rafu",
     countDown: 10,
     role: 0,
     shortDescription: {
